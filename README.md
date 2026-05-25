@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Oleksandr Dovhopolov
 
-<!--
-**OleksandrDovhopolov/OleksandrDovhopolov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Unity Developer with 6+ years of commercial experience in mobile casual and midcore games.
 
-Here are some ideas to get you started:
+Focus areas:
+- Unity gameplay systems
+- Mobile performance optimization
+- Addressables and memory management
+- SDK integrations: Ads, Analytics, IAP
+- CI/CD for Unity projects
+- C#/.NET backend for game systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Featured projects:
+- Unity-Mobile-LiveOps-Prototype — Unity mobile game prototype with some LiveOps systems
+- GameServer — C#/.NET backend for player saves, Battle Pass and IAP verification
